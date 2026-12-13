@@ -1,4 +1,6 @@
 # NeuroScan AI
+**Live demo:** https://neuroscan-ai-kranti.streamlit.app
+
 Brain MRI classification (Glioma, Meningioma, Pituitary, No Tumor) with Grad-CAM and PDF reports.
 
 **Educational and research prototype. Not a medical diagnostic device.**
@@ -32,6 +34,15 @@ and `!python train.py --data data`, then download `weights/classifier.pt` into y
 - gradcam.py: explainability
 - report.py: PDF report
 - app.py: web interface
+
+## Results (1,600 test images)
+Accuracy: 94.9%
+
+Recall: Glioma 82.0%, Meningioma 98.3%, Pituitary 99.5%, No Tumor 100%
+
+The model still misses 18% of gliomas and can be unreliable on screenshots or web images.
+
+![Confusion matrix](confusion_matrix.png)
 
 ## Limitations
 - Softmax confidence is not a calibrated probability of being correct.
