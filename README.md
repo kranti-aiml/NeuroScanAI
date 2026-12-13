@@ -23,6 +23,9 @@
 - 📊 Confidence score for every class
 - 📄 Downloadable **PDF report**
 
+## 📄 Sample report
+[View a sample PDF report](sample_report.pdf)
+
 ## ⚙️ How it works
 ```mermaid
 flowchart LR
